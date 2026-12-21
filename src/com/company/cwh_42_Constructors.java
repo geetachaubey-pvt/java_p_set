@@ -14,6 +14,10 @@ class MyMainEmployee{
          id= 45;
          name = "myName";
      }
+     public MyMainEmployee(String myName){
+        id = 1;
+        name = myName;
+     }
 
     public String getName() {return name;}
     public void setName(String n){this.name = n;}
@@ -24,10 +28,13 @@ public class cwh_42_Constructors {
     public static void main(String[] args) {
 
         MyMainEmployee harry = new MyMainEmployee("ProgramingWithHarry" ,4);
+
 //        harry.setName("CodeWithHarry");
 //        harry.setId(34);
         System.out.println(harry.getId());
         System.out.println(harry.getName());
+
+        System.out.println(harry.getId());
 
 
     }
