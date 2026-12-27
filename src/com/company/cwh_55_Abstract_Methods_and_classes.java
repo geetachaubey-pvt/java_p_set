@@ -6,12 +6,14 @@ interface Bicycle{
     void speedUp(int increment);
 }
 interface HornBicycle{
+    int x=45;
    void bloHornk3g();
    void blogHornmhn();
 }
 
 
 class AvonCycle implements Bicycle ,HornBicycle{
+  //  public int x =5;
     void blowHorn(){
         System.out.println("pee pee poo poo");
     }
@@ -38,10 +40,11 @@ public class cwh_55_Abstract_Methods_and_classes {
 
         // you can create properties in Interface
         System.out.println(cycleHarry.a);
+        System.out.println(cycleHarry.x);
 
         // You cannot modify the properties in Interfaces as they are final
-//        cycleHarry.a = 452;
-//        System.out.println(cycleHarry.a);
+       // cycleHarry.a = 452;
+        System.out.println(cycleHarry.a);
 
         cycleHarry.bloHornk3g();
         cycleHarry.blogHornmhn();
