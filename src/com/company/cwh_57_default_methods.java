@@ -7,6 +7,7 @@ interface MyCamera{
         System.out.println("Good Morning");
     }
     default void record4kVideo(){
+        greet();
         System.out.println("Recordingin 4k");
     }
 
@@ -32,6 +33,9 @@ static class MySmartPhone extends MyCellPhone implements MyWifi, MyCamera{
     public void recordVideo(){
         System.out.println("Taking snap");
     }
+    public void record4kVideo(){
+        System.out.println("taking snap and recording in 4k");
+    }
     public String[] getNetworks(){
         System.out.println("Getting List of Networks");
         String[] networksList = {"Harry", "Prashanth" ,"Anjali5G"};
@@ -45,6 +49,7 @@ public class cwh_57_default_methods {
     public static void main(String[] args) {
         MySmartPhone ms = new MySmartPhone();
         ms.record4kVideo();
+//        ms.greet();   -> Throws an error!
         String[] ar = ms.getNetworks();
         for(String item: ar){
             System.out.println(item);
