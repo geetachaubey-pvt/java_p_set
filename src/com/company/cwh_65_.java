@@ -1,6 +1,6 @@
 package com.company;
 
-import java.util.Scanner;
+import java.util.Scanner;   //  --> build in package
 //import java.util.*;
 
 public class cwh_65_ {
